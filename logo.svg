@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" role="img" aria-label="جمال أيمن">
+  <rect x="2" y="2" width="636" height="216" rx="26" fill="#F7EFE0" stroke="#1D1A17" stroke-width="4"/>
+  <rect x="22" y="22" width="596" height="176" rx="16" fill="none" stroke="#B4762A" stroke-width="1.5"/>
+  <text x="320" y="126" text-anchor="middle" direction="rtl"
+        font-family="'Noto Naskh Arabic','Amiri','Scheherazade New','Times New Roman',serif"
+        font-size="82" fill="#1D1A17" letter-spacing="1">جمال أيمن</text>
+  <line x1="196" y1="152" x2="444" y2="152" stroke="#B4762A" stroke-width="2"/>
+  <text x="320" y="180" text-anchor="middle"
+        font-family="'DejaVu Sans','Helvetica Neue',Arial,sans-serif"
+        font-size="17" fill="#4A4139" letter-spacing="7">GAMAL AYMAN</text>
+</svg>
