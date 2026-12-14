@@ -1,4 +1,6 @@
-# جمال أيمن — Gamal Ayman
+# جمال أيمن
+
+**Gamal Ayman**
 
 <img src="logo.svg" alt="جمال أيمن" width="360">
 
